@@ -5,4 +5,6 @@ Documentação do projeto.
 
 * [Pasta compartilhada](https://drive.google.com/drive/u/0/folders/12RE1a1y0xicQTSiGfGMjgCvZMpiWJOyp)
 
+Sprints da equipe.
+
 * [Quadro da Sprint -1](https://trello.com/invite/b/rDuB54AT/91ca7093e08d77efab067d213ce50f63/palestra)
